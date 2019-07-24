@@ -3,9 +3,9 @@ Next Gen DevOps Transformation Framework
 
 ##What is it?
 
-The Next Gen DevOps Transformation Framework is an attempt to provide organisations with a structured approach to a DevOps transition.
+The Next Gen DevOps Transformation Framework provides organisations with a structured approach to a DevOps or SRE transition.
 
-The framework is presented so that anyone reading it can understand the nature and complexity of a transition to DevOps. It also allows organisations to choose which challenge to tackle first. Each project has been structured to provide clear benefits. In addition to this the framework presents further capabilities that can be made available to an organisation with a little extra work by combining the capabilities delivered by multiple projects.
+The framework is presented so that anyone reading it can understand the nature and complexity of a transition to DevOps or further on to SRE. It also allows organisations to choose which challenge to tackle first. Each project has been structured to provide clear benefits. In addition to this the framework presents further capabilities that can be made available to an organisation with a little extra work by combining the capabilities delivered by multiple projects.
 
 The framework is presented as a series of tables to ensure the reader understands the flow from one capability level to the next. While this makes editing the individual markdown documents less convenient it was decided as a necessary compromise to ensure the projects goals were met.
 
@@ -59,19 +59,14 @@ However should additional documentation be required that doesn't sit well within
 
 ##Licensing
 
-The Next Gen DevOps Transformation Framework is licensed under the 
-Creative Commons CC0 1.0 Universal (CC0 1.0) licence. See 
-https://creativecommons.org/publicdomain/zero/1.0/ for more details.
+The Next Gen DevOps Transformation Framework is licensed under the Creative Commons CC0 1.0 Universal (CC0 1.0) licence. See https://creativecommons.org/publicdomain/zero/1.0/ for more details.
 
 ##Contacts
 
-If you want to be informed about new releases, fixes, general news 
-and information about the Next Gen DevOps Transformation Framework
-subscribe to the Next Gen DevOps mailing list as described here:
+If you want to be informed about new releases, fixes, general news and information about the Next Gen DevOps Transformation Framework subscribe to the Next Gen DevOps mailing list as described here:
 [https://groups.google.com/forum/#!forum/ngdotf](https://groups.google.com/forum/#!forum/ngdotf)
 
 ##Bug reporting and contributing
 If you have a bug report for please use Github's issues feature.
 
-If you want to participate in actively developing the Next Gen DevOps
-Transformation Framework please send a pull request. All submissions will be reviewed in line with the framework's **What is it?** section above.
+If you want to participate in actively developing the Next Gen DevOps Transformation Framework please send a pull request. All submissions will be reviewed in line with the framework's **What is it?** section above.
