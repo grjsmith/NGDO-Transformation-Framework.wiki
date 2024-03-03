@@ -1,4 +1,4 @@
-#3rd Party Component Management
+# 3rd Party Component Management
 
 | Capability Level | Capability Name | Description | Observed Behaviour | Project Scope |
 |--------|--------|--------|--------|--------|
