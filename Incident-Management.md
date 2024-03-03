@@ -1,4 +1,4 @@
-#Incident Management
+# Incident Management
 
 | Capability Level | Capability Name | Description | Observed Behaviour | Project Scope |
 |--------|--------|--------|--------|--------|
